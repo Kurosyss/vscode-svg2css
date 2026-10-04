@@ -1,0 +1,173 @@
+{
+  "name": "svg2css",
+  "displayName": "SVG2CSS Studio — SVG to CSS & Tailwind Converter",
+  "description": "Convert SVG files and code directly into optimized CSS Data URIs, CSS mask-images (currentColor), and Tailwind CSS classes with one click.",
+  "version": "1.0.0",
+  "publisher": "Kurosyss",
+  "icon": "icon.png",
+  "galleryBanner": {
+    "color": "#090d16",
+    "theme": "dark"
+  },
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Other",
+    "Formatters",
+    "Snippets"
+  ],
+  "keywords": [
+    "svg",
+    "css",
+    "svg to css",
+    "data-uri",
+    "mask-image",
+    "tailwind",
+    "converter",
+    "frontend"
+  ],
+  "homepage": "https://svg2css.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/svg2css/vscode-svg2css"
+  },
+  "bugs": {
+    "url": "https://github.com/svg2css/vscode-svg2css/issues"
+  },
+  "main": "./dist/extension.js",
+  "activationEvents": [
+    "onCommand:svg2css.copyBackground",
+    "onCommand:svg2css.copyMask",
+    "onCommand:svg2css.copyTailwind",
+    "onCommand:svg2css.copyDataUri",
+    "onCommand:svg2css.copyBase64",
+    "onCommand:svg2css.openWebStudio"
+  ],
+  "contributes": {
+    "commands": [
+      {
+        "command": "svg2css.copyBackground",
+        "title": "SVG2CSS: Copy as CSS background-image",
+        "category": "SVG2CSS"
+      },
+      {
+        "command": "svg2css.copyMask",
+        "title": "SVG2CSS: Copy as CSS mask-image (currentColor)",
+        "category": "SVG2CSS"
+      },
+      {
+        "command": "svg2css.copyTailwind",
+        "title": "SVG2CSS: Copy as Tailwind CSS Class",
+        "category": "SVG2CSS"
+      },
+      {
+        "command": "svg2css.copyDataUri",
+        "title": "SVG2CSS: Copy URL-encoded Data URI",
+        "category": "SVG2CSS"
+      },
+      {
+        "command": "svg2css.copyBase64",
+        "title": "SVG2CSS: Copy Base64 Data URI",
+        "category": "SVG2CSS"
+      },
+      {
+        "command": "svg2css.openWebStudio",
+        "title": "SVG2CSS: Open Interactive Web Studio (svg2css.com)",
+        "category": "SVG2CSS"
+      }
+    ],
+    "submenus": [
+      {
+        "id": "svg2css.explorerSubmenu",
+        "label": "SVG2CSS Studio"
+      },
+      {
+        "id": "svg2css.editorSubmenu",
+        "label": "SVG2CSS Studio"
+      }
+    ],
+    "menus": {
+      "explorer/context": [
+        {
+          "submenu": "svg2css.explorerSubmenu",
+          "when": "resourceExtname == .svg",
+          "group": "7_modification@1"
+        }
+      ],
+      "editor/context": [
+        {
+          "submenu": "svg2css.editorSubmenu",
+          "when": "editorHasSelection || resourceExtname == .svg",
+          "group": "7_modification@1"
+        }
+      ],
+      "svg2css.explorerSubmenu": [
+        {
+          "command": "svg2css.copyBackground",
+          "group": "1_css@1"
+        },
+        {
+          "command": "svg2css.copyMask",
+          "group": "1_css@2"
+        },
+        {
+          "command": "svg2css.copyTailwind",
+          "group": "1_css@3"
+        },
+        {
+          "command": "svg2css.copyDataUri",
+          "group": "2_uri@1"
+        },
+        {
+          "command": "svg2css.copyBase64",
+          "group": "2_uri@2"
+        },
+        {
+          "command": "svg2css.openWebStudio",
+          "group": "3_web@1"
+        }
+      ],
+      "svg2css.editorSubmenu": [
+        {
+          "command": "svg2css.copyBackground",
+          "group": "1_css@1"
+        },
+        {
+          "command": "svg2css.copyMask",
+          "group": "1_css@2"
+        },
+        {
+          "command": "svg2css.copyTailwind",
+          "group": "1_css@3"
+        },
+        {
+          "command": "svg2css.copyDataUri",
+          "group": "2_uri@1"
+        },
+        {
+          "command": "svg2css.copyBase64",
+          "group": "2_uri@2"
+        },
+        {
+          "command": "svg2css.openWebStudio",
+          "group": "3_web@1"
+        }
+      ]
+    }
+  },
+  "scripts": {
+    "vscode:prepublish": "npm run build",
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./",
+    "build": "node esbuild.js --production",
+    "test": "node test/converter.test.js",
+    "package": "npx @vscode/vsce package"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "@types/vscode": "^1.85.0",
+    "esbuild": "^0.25.0",
+    "typescript": "^5.3.3"
+  }
+}
