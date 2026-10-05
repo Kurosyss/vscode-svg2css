@@ -2,6 +2,10 @@
 
 All notable changes to the "svg2css" extension will be documented in this file.
 
+## [1.0.1] - 2026-10-05
+
+- Updated official GitHub repository and issue tracker URLs to https://github.com/Kurosyss/vscode-svg2css.
+
 ## [1.0.0] - 2026-10-03
 
 ### Initial Release

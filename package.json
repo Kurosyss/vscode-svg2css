@@ -2,7 +2,7 @@
   "name": "svg2css",
   "displayName": "SVG2CSS Studio — SVG to CSS & Tailwind Converter",
   "description": "Convert SVG files and code directly into optimized CSS Data URIs, CSS mask-images (currentColor), and Tailwind CSS classes with one click.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "publisher": "Kurosyss",
   "icon": "icon.png",
   "galleryBanner": {
