@@ -30,31 +30,36 @@ description: Convert SVG files, raw SVG markup, or CSS Data URIs into optimized 
 
 ## Quick CLI Usage
 
-Run the bundled offline converter (`scripts/svg2css.mjs`) instead of hand-escaping SVG strings:
+Run the bundled offline converter (`scripts/svg2css.mjs`) instead of hand-escaping SVG strings.
+
+Convert a local `.svg` file to a CSS `background-image` declaration:
 
 ```bash
-# Convert a local .svg file to a CSS background-image declaration
 node scripts/svg2css.mjs ./icon.svg --format background
 ```
 
+Generate a full cross-browser `currentColor` mask rule:
+
 ```bash
-# Generate a full cross-browser currentColor mask rule
 node scripts/svg2css.mjs ./icon.svg --format mask --rule --selector ".icon-check"
 ```
 
+Generate Tailwind CSS v3/v4 arbitrary background or mask classes:
+
 ```bash
-# Generate Tailwind CSS v3/v4 arbitrary background or mask classes
 node scripts/svg2css.mjs ./icon.svg --format tailwind
 node scripts/svg2css.mjs ./icon.svg --format tailwind-mask
 ```
 
+Reverse-decode a CSS Data URI or Base64 string back to SVG:
+
 ```bash
-# Reverse-decode a CSS Data URI or Base64 string back to SVG
 node scripts/svg2css.mjs "data:image/svg+xml,%3Csvg..." --format decode
 ```
 
+Pipe SVG markup via `stdin` and return all formats as JSON:
+
 ```bash
-# Pipe SVG markup via stdin and return all formats as JSON
 cat ./icon.svg | node scripts/svg2css.mjs - --format all
 ```
 
