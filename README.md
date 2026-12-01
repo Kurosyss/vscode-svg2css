@@ -5,6 +5,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Web Studio](https://img.shields.io/badge/Web%20App-svg2css.com-emerald.svg)](https://svg2css.com)
 [![Zero Dependencies](https://img.shields.io/badge/Dependencies-0-success.svg)](package.json)
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-support-ffdd00?logo=buymeacoffee&logoColor=000000)](https://buymeacoffee.com/kurosys)
 
 ---
 
@@ -85,6 +86,14 @@ Need interactive canvas testing, dark/light canvas preview, or in-depth technica
 - 🖥️ **Interactive Web Studio**: [https://svg2css.com](https://svg2css.com)
 - 📚 **Technical Documentation**: [https://svg2css.com/docs](https://svg2css.com/docs)
 - 📊 **URL Encode vs Base64 Benchmark**: [Read the performance guide](https://svg2css.com/docs/svg-url-encode-vs-base64)
+
+---
+
+## ☕ Support
+
+SVG2CSS Studio is 100% free, offline-first, and ad-free. If this extension saves you time, you can support ongoing maintenance:
+
+- [Buy Me a Coffee](https://buymeacoffee.com/kurosys)
 
 ---
 

@@ -35,6 +35,9 @@
   "bugs": {
     "url": "https://github.com/Kurosyss/vscode-svg2css/issues"
   },
+  "sponsor": {
+    "url": "https://buymeacoffee.com/kurosys"
+  },
   "main": "./dist/extension.js",
   "activationEvents": [
     "onCommand:svg2css.copyBackground",
