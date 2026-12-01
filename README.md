@@ -89,6 +89,16 @@ Need interactive canvas testing, dark/light canvas preview, or in-depth technica
 
 ---
 
+## 🤖 AI Agent Skill (`skills.sh`)
+
+Using Claude Code, Cursor, Copilot, Codex, or Antigravity? Install the `svg-to-css` skill so your coding agent uses our offline zero-dependency converter and escaping rules instead of breaking SVG Data URIs by hand:
+
+```bash
+npx skills add Kurosyss/vscode-svg2css
+```
+
+---
+
 ## ☕ Support
 
 SVG2CSS Studio is 100% free, offline-first, and ad-free. If this extension saves you time, you can support ongoing maintenance:
